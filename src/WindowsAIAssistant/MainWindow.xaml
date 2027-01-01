@@ -39,16 +39,16 @@
                         <Border Width="34" Height="34" CornerRadius="11" Background="#6E3E9B">
                             <TextBlock Text="✦" FontSize="21" HorizontalAlignment="Center" VerticalAlignment="Center"/>
                         </Border>
-                        <TextBlock Text="  AI ASSISTANT" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center" CharacterSpacing="90"/>
+                        <TextBlock Text="  AI ASSISTANT" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
                     </StackPanel>
-                    <TextBlock Text="WORKSPACE" Foreground="#747D8C" FontSize="10" FontWeight="Bold" Margin="4,0,0,12" CharacterSpacing="120"/>
+                    <TextBlock Text="WORKSPACE" Foreground="#747D8C" FontSize="10" FontWeight="Bold" Margin="4,0,0,12"/>
                     <Button Style="{StaticResource QuietButton}" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" Margin="0,0,0,8" Background="#292333" BorderBrush="#59406F" Content="✧   Новый диалог"/>
                     <Button Style="{StaticResource QuietButton}" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" Margin="0,0,0,8" Content="⌘   Инструменты"/>
                     <Button Style="{StaticResource QuietButton}" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" Margin="0,0,0,8" Content="◷   История"/>
                 </StackPanel>
                 <StackPanel DockPanel.Dock="Bottom">
                     <Border Height="1" Background="#292F39" Margin="0,0,0,16"/>
-                    <TextBlock Text="LOCAL MODE" Foreground="#747D8C" FontSize="10" FontWeight="Bold" CharacterSpacing="120" Margin="4,0,0,8"/>
+                    <TextBlock Text="LOCAL MODE" Foreground="#747D8C" FontSize="10" FontWeight="Bold" Margin="4,0,0,8"/>
                     <StackPanel Orientation="Horizontal" Margin="4,0,0,0">
                         <Ellipse Width="7" Height="7" Fill="#59D69B" VerticalAlignment="Center"/>
                         <TextBlock Text="  Интерфейс запущен" Foreground="#AAB2BF" FontSize="12"/>
@@ -66,7 +66,7 @@
             </Grid.RowDefinitions>
             <Grid Grid.Row="0">
                 <StackPanel>
-                    <TextBlock Text="PERSONAL AI" Foreground="#A88AC7" FontSize="10" FontWeight="Bold" CharacterSpacing="180"/>
+                    <TextBlock Text="PERSONAL AI" Foreground="#A88AC7" FontSize="10" FontWeight="Bold"/>
                     <TextBlock Text="Привет. Чем займёмся?" FontSize="27" FontWeight="SemiBold" Margin="0,7,0,0"/>
                 </StackPanel>
                 <Border HorizontalAlignment="Right" VerticalAlignment="Top" Background="#1B2028" BorderBrush="#303744" BorderThickness="1" CornerRadius="16" Padding="12,7">
